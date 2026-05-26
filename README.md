@@ -1,1 +1,1 @@
-# krushisahayog-Ai-basede-agriculture-support-system
+# krushisahayog-Ai-based-agriculture-support-system
